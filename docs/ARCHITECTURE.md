@@ -23,7 +23,7 @@
 - 达标地区不足两个时不生成地区组和手动选择组，主组及服务组直接引用非落地节点。空候选补 `DIRECT`，动态 `include-all` 来源除外。
 - 地区组与低倍率组的正则来源同时排除已知落地节点，避免前置代理通过这些组重新选择落地节点。排除正则按完整节点名匹配并转义特殊字符。
 - 所有服务组都保留本分支定义；不恢复金融、TikTok 等已删除的服务组。输入中的 Tailscale 节点仅作分类隔离，不生成其专用组或分流规则。
-- Emby、LinkedIn、Facebook、WhatsApp、SteamCN、Steam、Microsoft、Crypto 和 SSH 保留原有分流。SteamFix、SteamCN 直连规则先于 Steam 代理规则。GoogleFCM 的强制直连例外随上游移除。
+- Emby、LinkedIn、Facebook、WhatsApp、SteamCN、Steam、Roblox、Microsoft、Crypto 和 SSH 提供独立分流。Roblox 服务组紧接 Steam，使用 blackmatrix7 的 Roblox YAML 规则集。SteamFix、SteamCN 直连规则先于 Steam 代理规则。GoogleFCM 的强制直连例外随上游移除。
 - 静态资源优先低倍率组，其余候选顺序保持一致。VS Code 下载域名进入 AdditionalCDNResources。
 - 自动测速间隔保持 300 秒，容差保持 30 毫秒。
 - DNS 按上游白名单继承 `listen`、两个 policy、`proxy-server-nameserver` 和 `fake-ip-filter`。脚本生成的核心 DNS 字段优先，`hosts` 仅在源配置存在时保留。无专用 DoH 注入。

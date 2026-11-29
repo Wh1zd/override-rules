@@ -44,6 +44,7 @@ export const ICONS = {
     global: `${QURE}/Global.png`,
     emby: "https://raw.githubusercontent.com/lige47/lige_icon/main/icon/04ProxySoft/emby.png",
     steam: `${QURE}/Steam.png`,
+    roblox: "https://raw.githubusercontent.com/lige47/lige_icon/main/icon/04ProxySoft/roblox.png",
     ssh: `${QURE}/Server.png`,
     linkedin: `${CDN_URL}/gh/Wh1zd/override-rules@main/icons/Linkedin.png`,
     facebook: `${CDN_URL}/gh/Wh1zd/override-rules@main/icons/Facebook.png`,

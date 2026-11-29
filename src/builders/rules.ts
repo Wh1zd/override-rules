@@ -26,6 +26,7 @@ const baseRules = [
     ruleSet("SteamFix", "DIRECT"),
     ruleSet("SteamCN", "DIRECT"),
     ruleSet("Steam", PROXY_GROUPS.STEAM),
+    ruleSet("Roblox", PROXY_GROUPS.ROBLOX),
     `GEOSITE,google-play@cn,DIRECT`,
     `GEOSITE,microsoft@cn,DIRECT`,
     `GEOSITE,apple,${PROXY_GROUPS.APPLE}`,

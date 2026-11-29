@@ -50,6 +50,14 @@ export const ruleSets = {
         url: `${CDN_URL}/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Steam/Steam.yaml`,
         path: "./ruleset/Steam.yaml",
     },
+    Roblox: {
+        type: "http",
+        behavior: "classical",
+        format: "yaml",
+        interval: 86400,
+        url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/Roblox/Roblox.yaml",
+        path: "./ruleset/Roblox.yaml",
+    },
     Emby: {
         type: "http",
         behavior: "classical",

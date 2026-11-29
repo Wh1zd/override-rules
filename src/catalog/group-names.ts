@@ -18,6 +18,7 @@ export const PROXY_GROUPS = {
     NETFLIX: "Netflix",
     EMBY: "Emby",
     STEAM: "Steam",
+    ROBLOX: "Roblox",
     TELEGRAM: "Telegram",
     TWITCH: "Twitch",
     SSH: "SSH",

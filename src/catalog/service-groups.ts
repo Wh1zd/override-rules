@@ -44,6 +44,7 @@ export const serviceGroups: ServiceGroupDef[] = [
     { name: PROXY_GROUPS.NETFLIX, icon: ICONS.netflix, proxies: (ctx) => ctx.lists.defaultProxies },
     { name: PROXY_GROUPS.EMBY, icon: ICONS.emby, proxies: (ctx) => ctx.lists.defaultProxies },
     { name: PROXY_GROUPS.STEAM, icon: ICONS.steam, proxies: (ctx) => ctx.lists.defaultProxies },
+    { name: PROXY_GROUPS.ROBLOX, icon: ICONS.roblox, proxies: (ctx) => ctx.lists.defaultProxies },
     {
         name: PROXY_GROUPS.TELEGRAM,
         icon: ICONS.telegram,
