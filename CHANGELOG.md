@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.5.26](https://github.com/Wh1zd/override-rules/compare/src-v2.5.25...src-v2.5.26) (2026-11-29)
+
+### 更新
+
+- 新增 Roblox 独立策略组，紧接 Steam，沿用默认候选代理。
+- 使用 blackmatrix7 的 Roblox YAML 规则集及 lige47 提供的 Roblox 图标。
+- JS 动态覆写及静态 YAML 均包含 Roblox 策略和分流规则。
+
 ## [2.5.25](https://github.com/Wh1zd/override-rules/compare/src-v2.5.24...src-v2.5.25) (2026-11-27)
 
 ### 更新
