@@ -63,7 +63,7 @@ export const ruleSets = {
         behavior: "classical",
         format: "text",
         interval: 86400,
-        url: "https://gist.githubusercontent.com/Wh1zd/05eafe178495df357821f91825a1a430/raw/Emby.list",
+        url: "https://raw.githubusercontent.com/666OS/rules/release/surge/Emby.txt",
         path: "./ruleset/Emby.txt",
     },
     AdditionalFilter: {
